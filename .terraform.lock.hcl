@@ -8,11 +8,3 @@ provider "registry.terraform.io/integrations/github" {
     "h1:rjBBNd1AT8tYk65AgALeXdirRW5gXvqTOjTJ7lJQXHA=",
   ]
 }
-
-provider "registry.terraform.io/mastercard/restapi" {
-  version     = "3.0.0"
-  constraints = "3.0.0"
-  hashes = [
-    "h1:Fqxoc6bsydl6iWGx6ZvyqUDdGt7Cb4sW/BSHhBeHGgw=",
-  ]
-}
